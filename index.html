@@ -6,23 +6,23 @@
     <title>Sistem Pergerakan Pegawai (Cloud Version)</title>
     <script type="module">
         import { initializeApp } from "https://www.gstatic.com/firebasejs/10.7.1/firebase-app.js";
-        import { getFirestore, collection, addDoc, onSnapshot, query, orderBy, doc, deleteDoc, updateDoc, getDoc } 
-        from "https://www.gstatic.com/firebasejs/10.7.1/firebase-firestore.js";
+    	import { getFirestore, collection, addDoc, onSnapshot, query, doc, deleteDoc, updateDoc, getDoc } 
+    	from "https://www.gstatic.com/firebasejs/10.7.1/firebase-firestore.js";
 
         // --- GANTIKAN DENGAN FIREBASE CONFIG ANDA DI SINI ---
         const firebaseConfig = {
-  	apiKey: "AIzaSyA3m4GL0Nke7spCwDm8GcZDo1yoYGLKbtc",
-  	authDomain: "sistem-rekod-fail.firebaseapp.com",
-  	projectId: "sistem-rekod-fail",
-  	storageBucket: "sistem-rekod-fail.firebasestorage.app",
-  	messagingSenderId: "543329165251",
-  	appId: "1:543329165251:web:0bb357cc5a31e7065de776",
-  	measurementId: "G-YBKTH94T4B"
-	};
+        apiKey: "AIzaSyA3m4GL0Nke7spCwDm8GcZDo1yoYGLKbtc",
+        authDomain: "sistem-rekod-fail.firebaseapp.com",
+        projectId: "sistem-rekod-fail",
+        storageBucket: "sistem-rekod-fail.firebasestorage.app",
+        messagingSenderId: "543329165251",
+        appId: "1:543329165251:web:0bb357cc5a31e7065de776",
+        measurementId: "G-YBKTH94T4B"
+    };
 
         const app = initializeApp(firebaseConfig);
-        const db = getFirestore(app);
-        const colRef = collection(db, "pergerakan");
+    	const db = getFirestore(app);
+    	const colRef = collection(db, "pergerakan");
 
         // UI Elements
         const form = document.getElementById('movementForm');
